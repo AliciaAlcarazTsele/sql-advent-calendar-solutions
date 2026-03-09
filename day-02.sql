@@ -24,4 +24,4 @@
 
 SELECT p.toy_id, toy_name
 FROM toy_production p
-JOIN toy_delivery d ON p.toy_id = d.toy_id
+JOIN toy_delivery d ON p.toy_id = d.toy_id;
